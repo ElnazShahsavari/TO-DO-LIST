@@ -1,0 +1,28 @@
+/* my things */
+.my-text{
+    color: rgb(110, 32, 183);
+}
+
+.my-size{
+    font-size: 70px;
+}
+
+.my-w{
+    width: 600px;
+}
+
+.my-border{
+    border: 3px solid rgb(110, 32, 183);
+}
+
+.my-bg{
+    background-color: rgb(211, 165, 255);
+}
+
+.my-bg2{
+    background-color: rgb(230, 204, 255);
+}
+
+.my-bg3{
+    background-color: rgb(241, 227, 255);
+}
